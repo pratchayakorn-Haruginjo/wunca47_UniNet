@@ -5,7 +5,10 @@
 dialog{background:#0d2649;color:white;width:min(94%,440px);border:1px solid #446b97;padding:24px;border-radius:24px}dialog::backdrop{background:#021026bf;backdrop-filter:blur(5px)}h2{line-height:1.4;margin:12px 0}#tray{display:flex;align-items:center;gap:14px;margin-top:12px}#piece{background-image:var(--pic);background-size:526.316% 625%;width:78px;height:78px;flex:none;border:3px solid cyan;touch-action:none;cursor:grab;user-select:none;background-color:white;background-origin:border-box}#panel{position:relative;z-index:2}footer{gap:12px;flex-wrap:wrap}.good{color:#57ecc3}.oops{color:#ffb475}
 @media(max-width:740px){main{display:block;max-width:440px;padding:10px 0}header,footer{padding:9px 0}h1{margin:6px 0;font-size:35px;letter-spacing:-1px}p{margin:6px 0;font-size:14px}#board{margin:12px auto 0;width:min(100%,49svh)}small{font-size:11px}.bars{margin:5px 0}#panel{font-size:14px}#piece{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){.flow{animation:none}}
-@media(max-width:740px){body:has(#piece) #panel{position:sticky;top:0;background:#091e40;padding:6px;border-radius:12px}} #piece{box-shadow:0 5px 18px #00193744} </style>
+@media(max-width:740px){body:has(#piece) #panel{position:sticky;top:0;background:#091e40;padding:6px;border-radius:12px}} #piece{box-shadow:0 5px 18px #00193744} h1 span{color:#f78129}
+@supports (background-clip:text) or (-webkit-background-clip:text){h1 span{background:linear-gradient(180deg,#f6a326 15%,#f47928 52%,#ee5230 85%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(.024em .025em .018em #ffffffad)}}
+@media(forced-colors:active){h1 span{color:CanvasText;filter:none}}
+</style>
 <header><b>UniNet　 /　 WUNCA 47</b><button onclick="help()">?　วิธีเล่น</button></header>
 <main><section><small>NOC　/　NETWORK CHALLENGE</small><h1>Connect <span>UniNet</span></h1>
 <p>ตอบคำถามเพื่อปลดล็อกชิ้นภาพ แล้วเลือกช่องวางเอง<br>เชื่อมต่อสำเร็จ <strong>3 จาก 6 จุด</strong> ก็รับรางวัลได้เลย</p>
@@ -24,13 +27,13 @@ UniNet ใช้ชื่อกลุ่มใดประสานความ�
 เครือข่ายใดเชื่อมโยงมหาวิทยาลัยชั้นนำในสหรัฐฯ ตามหน้า UniNet|Internet2|TEIN4|JGN2Plus|ThaiLIS|Internet2 ช่วยเชื่อมความร่วมมือกับมหาวิทยาลัยในสหรัฐฯ
 ตามหน้า UniNet เครือข่าย TEIN4 เชื่อมโยงทวีปใด|เอเชียและยุโรป|แอฟริกาและยุโรป|อเมริกาเหนือและใต้|เอเชียและอเมริกาใต้|TEIN4 เชื่อมสถาบันการศึกษาในเอเชียและยุโรป
 หน้า UniNet กล่าวถึง JGN2Plus คู่กับประเทศใด|ญี่ปุ่น|แคนาดา|อังกฤษ|บราซิล|JGN2Plus เชื่อมโยงสถาบันการศึกษาในญี่ปุ่น
-ภาพแผนผังใช้ชื่อใดสำหรับบริการ Wi-Fi โรมมิงทางการศึกษา|eduroam|ThaiLIS|TEIN4|ThaiREN|มองหาสัญลักษณ์ Wi-Fi ทางขวาของภาพ
+นักศึกษาไปเยือนมหาวิทยาลัยอื่นที่ร่วมโครงการ ต้องเลือกเครือข่าย Wi-Fi ใดเพื่อใช้บัญชีจากมหาวิทยาลัยต้นสังกัด|eduroam|ThaiLIS|TEIN4|ThaiREN|eduroam ช่วยให้ผู้ใช้จากสถาบันที่เข้าร่วมเชื่อมต่อ Wi-Fi ที่สถาบันอื่นในเครือข่ายได้ด้วยบัญชีเดิม
 กิจกรรมใดมักต้องใช้ความจุเครือข่ายสูงที่สุด|เรียนสดผ่านวิดีโอความละเอียดสูง|ส่งข้อความสั้น|อ่านไฟล์ในเครื่อง|พิมพ์รายงานออฟไลน์|การเรียนสดต้องส่งทั้งภาพและเสียงอย่างต่อเนื่อง
 เหตุใดจึงมีเครือข่ายเฉพาะด้านการศึกษา|ลดการแย่งช่องทางกับการใช้งานทั่วไป|เพิ่มพื้นที่ฮาร์ดดิสก์|ลดขนาดหน้าจอ|เพิ่มอายุแบตเตอรี่|เมื่อช่องทางหนาแน่น การเรียนทางไกลอาจสะดุด
 ใครได้ประโยชน์จากการวิจัยข้ามมหาวิทยาลัยผ่าน UniNet|นักวิจัยจากหลายสถาบัน|เฉพาะผู้ขายอุปกรณ์|เฉพาะช่างเดินสาย|เฉพาะผู้ให้บริการมือถือ|เครือข่ายความเร็วสูงช่วยให้ทีมต่างสถาบันร่วมงานกันได้
 คำว่า Traffic ในบริบทเครือข่ายหมายถึงอะไร|ข้อมูลที่วิ่งผ่านเครือข่าย|รถบนถนน|จำนวนห้องเรียน|ขนาดหน้าจอ|การดูวิดีโอและการสืบค้นข้อมูลล้วนสร้าง Traffic
-หน่วยงานใดปรากฏในแผนผัง UniNet คู่กับคำว่า Research Unit|หน่วยงานวิจัย|สถานีรถไฟ|ศูนย์การค้า|สถานีโทรทัศน์|ดูภาพกราฟทางซ้ายของศูนย์กลาง UniNet
-นอกจากมหาวิทยาลัยแล้ว ภาพหลอดไฟแทนสถาบันกลุ่มใด|วิทยาลัยอาชีวศึกษา|โรงเรียนสอนขับรถ|โรงเรียนดนตรี|โรงเรียนสอนภาษา|คำว่า Vocational Education หมายถึงอาชีวศึกษา`.split('\n').map(x=>x.split('|'))
+ทีมจากสองมหาวิทยาลัยต้องการแลกเปลี่ยนผลการทดลองผ่าน UniNet ควรติดต่อหน่วยงานใดเพื่อขอข้อมูลวิจัยโดยตรง|หน่วยงานวิจัย|ฝ่ายทะเบียนนักศึกษา|ฝ่ายอาคารสถานที่|ฝ่ายการเงิน|หน่วยงานวิจัยที่ทำการทดลองดูแลชุดข้อมูลและประสานการแลกเปลี่ยนผลกับทีมอื่นได้
+วิทยาลัยเทคนิคที่เปิดสอนระดับ ปวช. และ ปวส. จัดอยู่ในกลุ่มการศึกษาใด|อาชีวศึกษา|ประถมศึกษา|มัธยมศึกษาสายสามัญ|ปฐมวัย|อาชีวศึกษาเน้นทักษะวิชาชีพ เช่น งานช่างและเทคโนโลยี โดยมีหลักสูตรระดับ ปวช. และ ปวส.`.split('\n').map(x=>x.split('|'))
 const pos=[[33,16],[71,16],[16,44],[82,44],[28,74],[72,74]],names=['มหาวิทยาลัย','อาชีวศึกษา','หน่วยงานวิจัย','eduroam','วิทยาลัยชุมชน','Gateway'],get=id=>document.getElementById(id),B=get('board'),P=get('panel'),D=get('box')
 let deck,state,historyList,score,current,pending,elapsed,start,stamp,claimed
 function shuffle(a){a=[...a];for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
